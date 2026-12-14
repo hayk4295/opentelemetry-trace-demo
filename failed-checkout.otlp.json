@@ -1,0 +1,93 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "local-checkout"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "portfolio.checkout",
+            "version": "1.0.0"
+          },
+          "spans": [
+            {
+              "traceId": "05d9bc0b2f7dee0850835a72ca4a1845",
+              "spanId": "8f81eebe6e6265b0",
+              "name": "checkout",
+              "kind": 1,
+              "startTimeUnixNano": "1797269764496766471",
+              "attributes": [
+                {
+                  "key": "cart.item_count",
+                  "value": {
+                    "intValue": "3"
+                  }
+                }
+              ],
+              "status": {
+                "code": 2
+              },
+              "events": [
+                {
+                  "name": "exception",
+                  "timeUnixNano": "1797269764496791509",
+                  "attributes": [
+                    {
+                      "key": "exception.type",
+                      "value": {
+                        "stringValue": "InventoryError"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "endTimeUnixNano": "1797269764496792761"
+            },
+            {
+              "traceId": "05d9bc0b2f7dee0850835a72ca4a1845",
+              "spanId": "5bb76281f4529d7d",
+              "name": "inventory.check",
+              "kind": 1,
+              "startTimeUnixNano": "1797269764496775485",
+              "attributes": [
+                {
+                  "key": "inventory.available_units",
+                  "value": {
+                    "intValue": "2"
+                  }
+                }
+              ],
+              "parentSpanId": "8f81eebe6e6265b0",
+              "status": {
+                "code": 2
+              },
+              "events": [
+                {
+                  "name": "exception",
+                  "timeUnixNano": "1797269764496781114",
+                  "attributes": [
+                    {
+                      "key": "exception.type",
+                      "value": {
+                        "stringValue": "InventoryError"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "endTimeUnixNano": "1797269764496783147"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
